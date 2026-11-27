@@ -1,0 +1,61 @@
+# --- macOS ---------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+Icon?
+
+# --- Editor swap / backup / undo files -----------------------------------
+*~
+*.swp
+*.swo
+*.swn
+*.un~
+*.bak
+*.orig
+*.rej
+\#*\#
+.\#*
+Session.vim
+.netrwhist
+
+# --- Stow leftovers -------------------------------------------------------
+# Files created by `stow --adopt` conflicts or manual backups before stowing
+*.stow-bak
+*.pre-stow
+
+# --- Secrets & machine-local overrides -----------------------------------
+# Keep per-machine tweaks and credentials out of the repo; source them
+# from the tracked files if present (e.g. `[ -f ~/.bashrc.local ] && . ~/.bashrc.local`).
+*.local
+.env
+.env.*
+*.secret
+*.pem
+*.key
+
+# --- Runtime state written into stowed (folded) directories --------------
+# `stow .` symlinks whole directories when it can, so apps that write into
+# their config dir end up writing into this repo.
+
+# Neovim
+.config/**/nvim/.luarc.json
+.config/**/nvim/spell/*.spl
+.config/nvim/.luarc.json
+.config/nvim/spell/*.spl
+
+# Zed (assistant history, temp files from atomic saves)
+.config/zed/conversations/
+.config/zed/prompts/
+.config/zed/embeddings/
+.config/zed/.tmp*
+
+# Shell history that may land here
+.bash_history
+.bash_sessions/
+.lesshst
