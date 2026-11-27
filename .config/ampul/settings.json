@@ -1,0 +1,5 @@
+{
+  "ampulVersion": "1.0.3",
+  "runtime": "podman",
+  "containerUser": "dev"
+}
