@@ -10,8 +10,5 @@ PS1="${yellow}\u${reset} ${magenta}\W${reset}${green}\$(git_branch_suffix)${rese
 unset yellow magenta green reset
 
 export PATH="$HOME/.local/bin:$PATH"
+eval "$(/opt/homebrew/bin/brew shellenv)"
 
-for module_shell_config in "$HOME"/.bashrc.d/*.sh; do
-    [ -r "$module_shell_config" ] && . "$module_shell_config"
-done
-unset module_shell_config
