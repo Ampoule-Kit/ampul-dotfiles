@@ -1,5 +1,5 @@
 {
-  "ampulVersion": "2.1.1",
+  "ampulVersion": "2.1.2",
   "runtime": "podman",
   "containerUser": "morne",
   "ignoredPorts": []
