@@ -23,6 +23,20 @@ require("lazy").setup({
 	{ import = "plugins" },
 }, require "configs.lazy")
 
+-- base46 only recompiles its cache on plugin build, so a theme change in chadrc
+-- would otherwise be ignored until `:lua require("base46").load_all_highlights()`
+local function compile_theme_if_changed()
+	local theme = require("chadrc").base46.theme
+	local stamp_path = vim.g.base46_cache .. "theme_name"
+	local stamp = vim.fn.filereadable(stamp_path) == 1 and vim.fn.readfile(stamp_path)[1]
+	if stamp ~= theme or not vim.uv.fs_stat(vim.g.base46_cache .. "defaults") then
+		require("base46").load_all_highlights()
+		vim.fn.writefile({ theme }, stamp_path)
+	end
+end
+
+compile_theme_if_changed()
+
 dofile(vim.g.base46_cache .. "defaults")
 dofile(vim.g.base46_cache .. "statusline")
 

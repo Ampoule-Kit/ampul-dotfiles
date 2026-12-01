@@ -1,7 +1,7 @@
 local M = {}
 
 M.base46 = {
-	theme = "catppuccin",
+	theme = "gruvbox_material",
 }
 
 -- mason-registry's omnisharp v2.0.0 entry points at -net6.0 assets that release no longer ships

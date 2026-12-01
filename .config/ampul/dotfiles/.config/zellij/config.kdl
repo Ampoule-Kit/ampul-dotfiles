@@ -259,12 +259,12 @@ keybinds clear-defaults=true {
 
 plugins {
     tab-bar location="https://github.com/dj95/zjstatus/releases/download/v0.25.0/zjstatus.wasm" {
-        color_bar "#1e2030"
-        color_text "#cad3f5"
-        color_green "#a6da95"
-        color_peach "#f5a97f"
+        color_bar "#282828"
+        color_text "#d4be98"
+        color_green "#a9b665"
+        color_orange "#e78a4e"
 
-        format_left "#[bg=$bar,fg=$peach,bold] {session} {tabs}"
+        format_left "#[bg=$bar,fg=$orange,bold] {session} {tabs}"
         format_right "#[bg=$bar,fg=$text]{swap_layout} "
         format_space "#[bg=$bar]"
 
@@ -295,7 +295,23 @@ load_plugins {
 
 pane_frame_style "full"
 
-theme "catppuccin-macchiato"
+theme "gruvbox-material-dark"
+
+themes {
+    gruvbox-material-dark {
+        fg "#d4be98"
+        bg "#282828"
+        black "#282828"
+        red "#ea6962"
+        green "#a9b665"
+        yellow "#d8a657"
+        blue "#7daea3"
+        magenta "#d3869b"
+        cyan "#89b482"
+        white "#d4be98"
+        orange "#e78a4e"
+    }
+}
 
 show_startup_tips false
 
