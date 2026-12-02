@@ -12,3 +12,6 @@ unset yellow magenta green reset
 export PATH="$HOME/.local/bin:$PATH"
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
+export ANTHROPIC_MODEL="opus"
+
+

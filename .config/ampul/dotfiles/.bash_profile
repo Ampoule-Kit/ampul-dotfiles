@@ -17,3 +17,6 @@ for module_shell_config in "$HOME"/.bashrc.d/*.sh; do
     [ -r "$module_shell_config" ] && . "$module_shell_config"
 done
 unset module_shell_config
+
+export ANTHROPIC_MODEL="opus"
+
