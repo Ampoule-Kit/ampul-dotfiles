@@ -1,5 +1,5 @@
 {
-  "ampulVersion": "3.0.1",
+  "ampulVersion": "3.0.2",
   "runtime": "apple",
   "containerUser": "morne",
   "ignoredPorts": []
