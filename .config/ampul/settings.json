@@ -1,6 +1,6 @@
 {
-  "ampulVersion": "2.1.4",
-  "runtime": "podman",
+  "ampulVersion": "3.0.1",
+  "runtime": "apple",
   "containerUser": "morne",
   "ignoredPorts": []
 }

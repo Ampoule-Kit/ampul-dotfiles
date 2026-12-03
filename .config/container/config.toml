@@ -1,0 +1,6 @@
+[dns] 
+domain = "test"
+
+[build]
+cpus = 7
+memory = "6gb"
