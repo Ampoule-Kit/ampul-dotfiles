@@ -39,6 +39,7 @@
     "dock": "left",
   },
   "project_panel": {
+    "hide_hidden": false,
     "dock": "left",
     "hide_root": false,
     "auto_fold_dirs": false,
