@@ -49,12 +49,6 @@ Session.vim
 .config/nvim/.luarc.json
 .config/nvim/spell/*.spl
 
-# Zed (assistant history, temp files from atomic saves)
-.config/zed/conversations/
-.config/zed/prompts/
-.config/zed/embeddings/
-.config/zed/.tmp*
-
 # Shell history that may land here
 .bash_history
 .bash_sessions/
